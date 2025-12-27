@@ -1,0 +1,4 @@
+/* Tailwind v4 uses CSS-first imports.
+	`@import "tailwindcss";` pulls in theme tokens, preflight, and utilities.
+	Without the theme layer, you'll see only a tiny subset of utilities generated. */
+@import "tailwindcss";
